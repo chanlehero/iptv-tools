@@ -1,0 +1,8 @@
+iptv:
+ uid: 7UAMY296LQ3XR7
+ sources:
+  - name: CBiLANT IPTV
+    url: http://87c576b1.cbilant.com
+  - name: Amazzin IPTV
+    url: http://6c72636e.amazzin.pw
+  
