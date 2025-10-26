@@ -52,7 +52,7 @@ fo = open("iptv.m3u8", "w")
 fo.write( "#EXTM3U\n")
 for channel in channels:
     for source in tvSource:
-     fo.write(f"#EXTINF:-1, {channel.channelName}\n")
+     fo.write(f"#EXTINF:-1,group-title=\"Adult\",{channel.channelName}\n")
      fo.write(f"{source.url}/iptv/{uid}/{channel.channelId}/index.m3u\n")
 
 
